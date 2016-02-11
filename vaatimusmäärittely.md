@@ -188,7 +188,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
+![](https://www.lucidchart.com/publicSegments/view/1387e6ec-d6ed-4411-b154-b3860b396b43/image.png)
 
 ### Käyttötapaus 1
 
