@@ -5,7 +5,7 @@
 Tiina on 50 vuotias tulkki.
 Tiina on usein poissa kotoa pitkiä aikoja tulkkaamassa turisteille. Hän ei osaa kovin hyvin käyttää tekniikkaa, näytöt särkyvät ja Tiina joutuu ostamaan uuden laitteen usein. Tiinan työn takia hänen koiransa, Muffe, on usein kotona yksin pitkiä aikoja.
 
-##Arvo: Uskalikot, vaikuttajat
+##Arvo: Teknologiarajoitteiset, Paljon poissa kotoa
 
 ##Ryhmä/segmentti:
 
