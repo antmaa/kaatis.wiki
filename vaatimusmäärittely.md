@@ -141,10 +141,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ![](https://www.lucidchart.com/publicSegments/view/bdeeb6f0-6248-4185-a5fe-b7be382d70eb/image.png)
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku Videopuhelu
 
-* lorem ipsum
-* Blue Print-kuva ?
+![](https://www.lucidchart.com/publicSegments/view/30791917-e932-4017-8b4d-665b4650794b/image.png)
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
