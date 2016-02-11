@@ -127,9 +127,9 @@ ohjelmiston osa-alueita/lohkoja?
   * Autentikointi ?
   * Laskutus ?
 
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+## Tärkeimmät asiakaspolut 
 
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
+  * Asiakaspolut ovat kuvattuna Persoonan Jarmo näkökulmasta
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
