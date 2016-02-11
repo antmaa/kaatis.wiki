@@ -91,8 +91,8 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Linkki asiakasprofiiliin 1](Asiakas tapaus 1)
-  * [Linkki asiakasprofiiliin 2](asiakas2)
+  * [Jarmo Järvinen](Asiakas tapaus 1)
+  * [Tiina Kääntäjä](Asiakas tapaus 2)
   * [Linkki asiakasprofiiliin 3](asiakas3)
 
 
