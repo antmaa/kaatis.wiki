@@ -197,7 +197,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Ruokintalaiteten Asetuksien Säätäminen](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-2-Ruokintalaitteen-asetuksien-s%C3%A4%C3%A4t%C3%A4minen)
 
 ### Käyttötapaus 3
 
