@@ -137,10 +137,9 @@ ohjelmiston osa-alueita/lohkoja?
 * Blue Print-kuva ?
 
 
-### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
+### Asiakaspolku Pet Capsulen Ruokintaominaisuus
 
-* lorem ipsum
-* Blue Print-kuva ?
+![](https://www.lucidchart.com/publicSegments/view/bdeeb6f0-6248-4185-a5fe-b7be382d70eb/image.png)
 
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
