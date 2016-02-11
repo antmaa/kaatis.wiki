@@ -189,6 +189,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ![](https://www.lucidchart.com/publicSegments/view/1387e6ec-d6ed-4411-b154-b3860b396b43/image.png)
 ![](https://www.lucidchart.com/publicSegments/view/4d9f50a1-3827-4c1f-8958-025c82aecf5d/image.png)
+![](https://www.lucidchart.com/publicSegments/view/efcf9865-0833-40a9-8512-bd8273298f31/image.png)
 
 ### Käyttötapaus 1
 
