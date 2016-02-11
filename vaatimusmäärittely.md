@@ -14,7 +14,7 @@ Salattu/Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Petcapsule OY
 
 
 
@@ -25,15 +25,15 @@ Sisällysluettelo ?
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
+  * Dokumentti käy läpi Petcapsulen tuotteen 
   * Mihin se liittyy ? 
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * Petcapsule on laite jolla käyttäjä voi etänä valvoa/ hoitaa lemmikkieläintään poissaollessaan.
+  * Esimerkiksi asiakas haluaa nähdä lemmikillä kaiken olevan hyvin, matkatessaan maailmalla. Käyttäjä ei halua hankkia omaa henkilöä vahtimaan lemmikkiään. Petcapsule vastaa juuri tähän ongelmaan. Reaaliaikainen videokuva ja TÄHÄN OMINAISUUS, takaavat mielenrauhan ulkona kotoa
 
 ### Tilaaja
 
@@ -42,7 +42,7 @@ Sisällysluettelo ?
 
 ### Toimittaja
 
-  * Kuka on toimittaja, yhteistiedot ?
+  * Petcapsule OY ?
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
