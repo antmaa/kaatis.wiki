@@ -6,6 +6,7 @@
   * Marjatta on 75-vuotias eläkeläinen. 
   * Marjatta asuu Helsingin Punavuoressa. Hän on työskennnellyt opettajana peruskoulussa ala-asteella. Marjatta käy paljon eläkeläisille järjestetyillä matkoilla. Hän omistaa kolme maatiaiskissaa, joita hän haluaisi valvoa matkoillaan.
 
+* Arvo: Teknologiarajoitteinen
 
 ### Ryhmä/segmentti:
 
