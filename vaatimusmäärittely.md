@@ -25,24 +25,24 @@ Sisällysluettelo ?
 
 ## Johdatus
 
-  * Dokumentti käy läpi Petcapsulen tuotteen 
-  * Mihin se liittyy ? 
+  * Dokumentti käy läpi Petcapsulen tuotteen. 
+  * Perehdytään Petcapsule tuotteen käyttämisen haasteisiin ja ominaisuuksiin. 
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
-  * Petcapsule on laite jolla käyttäjä voi etänä valvoa/ hoitaa lemmikkieläintään poissaollessaan.
-  * Esimerkiksi asiakas haluaa nähdä lemmikillä kaiken olevan hyvin, matkatessaan maailmalla. Käyttäjä ei halua hankkia omaa henkilöä vahtimaan lemmikkiään. Petcapsule vastaa juuri tähän ongelmaan. Reaaliaikainen videokuva ja TÄHÄN OMINAISUUS, takaavat mielenrauhan ulkona kotoa
+  * Petcapsule on laite jolla käyttäjä voi etänä valvoa/ ruokkia lemmikkieläintään poissaollessaan.
+  * Esimerkiksi asiakas haluaa nähdä lemmikillä kaiken olevan hyvin, matkatessaan maailmalla. Käyttäjä ei halua hankkia omaa henkilöä vahtimaan lemmikkiään. Petcapsule vastaa juuri tähän ongelmaan. Reaaliaikainen videokuva ja reaaliaikainen ruokkimis mahdollisuus, takaavat mielenrauhan pitkiksikin ajoiksi poissa kotoa
 
 ### Tilaaja
 
-  * Kuka on tilaaja, yhteistiedot ?
+  * Mahdollisia tilaajia ovat kaikki lemmikin omistajat!
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Toimittaja
 
-  * Petcapsule OY ?
+  * Petcapsule OY 
   * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
 
 ### Aikataulu
