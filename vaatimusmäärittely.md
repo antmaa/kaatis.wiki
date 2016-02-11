@@ -133,8 +133,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
-* Blue Print-kuva ?
+![](https://www.lucidchart.com/publicSegments/view/3435fd99-1513-40a2-8026-87a1ab29096d/image.png)
+
 
 
 ### Asiakaspolku Pet Capsulen Ruokintaominaisuus
