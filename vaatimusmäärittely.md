@@ -20,7 +20,7 @@ Petcapsule OY
 
 ## Sisältö
 
-Sisällysluettelo ?
+Will be made when ready.
 
 
 ## Johdatus
@@ -38,12 +38,12 @@ Sisällysluettelo ?
 ### Tilaaja
 
   * Mahdollisia tilaajia ovat kaikki lemmikin omistajat!
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  
 
 ### Toimittaja
 
-  * Petcapsule OY 
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Petcapsule OY toimii nettikaupan voimalla, mahdollisesti toimittaa lemmikkikaupoille.
+  
 
 ### Aikataulu
 
@@ -52,10 +52,8 @@ Sisällysluettelo ?
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Vaatimusmäärittelyn hiominen | --- | 6.2.2017 |  | P3 |
+
 
 ## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
 
