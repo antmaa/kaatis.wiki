@@ -1,18 +1,18 @@
 4# Persoona 1
 
-![](https://openclipart.org/download/188390/russianvector.svg)
+![](https://www.lucidchart.com/publicSegments/view/9bdfe1c1-364d-471e-9335-ee38849a81c0/image.png)
 
-  * Jarmo Järvinen
-  * Jarno on 28 vuotias yksityisyrittäjä. 
-  * Jarno on juuri perustanut juuri oman firman. Firma vie suurimman osan jarmon ajasta ja valitettavasti hänellä ei jää paljoa aikaa kahdelle koiralleen. 
+  * Olga Turtzinat
+  * Olga on 35 vuotias laitonta turkistarhaa pitävä "yksityisyrittäjä". 
+  * Olga rakastaa kaikkien eläinten turkiksia ja omistaakin kolminumeroisen määrän eläimiä odottamassa vain jalostusta Olgan vaatekaappiin suurimpana ylpeydenaiheena hän varjelee albiinoa bengalintiikerin poikastaan. Tämä suomen Cruella de Vil on itse vainoharhaisuuden kuningatar, ja etsii jatkuvasti uusia keinoja varjella tulevia turkiksiaan. 
 
-  * Arvo: Uskalikot, Työmyyrät
+  * Arvo: Uhka, Imagovaara
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+valitettavasti mahdollinen asiakas
 
 ### Välineet ja vehkeet:
 
-Jarmo on kätevä tekniikan kanssa ja omistaa kaikki nykyaikaisen ihmisen tekniset mausteet.
+Vaikka Olgan nykyiset turvajärjestelmät koostuvatkin Rambomaisista sissi ansoista, on olga valmis tutustumaan teknologiaan   varjellakseen suojattejaan
