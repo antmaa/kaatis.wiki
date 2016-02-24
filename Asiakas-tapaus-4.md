@@ -4,7 +4,7 @@
 
   * Olga Turtzinat
   * Olga on 35 vuotias laitonta turkistarhaa pitävä "yksityisyrittäjä". 
-  * Olga rakastaa kaikkien eläinten turkiksia ja omistaakin kolminumeroisen määrän eläimiä odottamassa vain jalostusta Olgan vaatekaappiin suurimpana ylpeydenaiheena hän varjelee albiinoa bengalintiikerin poikastaan. Tämä suomen Cruella de Vil on itse vainoharhaisuuden kuningatar, ja etsii jatkuvasti uusia keinoja varjella tulevia turkiksiaan. 
+  * Olga rakastaa kaikkien eläinten turkiksia ja omistaakin kolminumeroisen määrän eläimiä odottamassa vain jalostusta Olgan vaatekaappiin. Suurimpana ylpeydenaiheena hän varjelee albiinoa bengalintiikerin poikastaan ja on valmis radikaaleihin toimenpiteisiin sen "turvallisuuden" puolesta. Tämä suomen Cruella de Vil on itse vainoharhaisuuden kuningatar, ja etsii jatkuvasti uusia keinoja varjella tulevia turkiksiaan. 
 
   * Arvo: Uhka, Imagovaara
 
