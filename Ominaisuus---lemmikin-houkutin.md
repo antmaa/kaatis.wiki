@@ -1,19 +1,14 @@
 # Lemmikin paikallehoukuttava lisälaite
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Maaheimo Antti
+* Status (Ehdotus)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Petalarm on pieni pattereilla toimiva lisälaite, joka sylkee lemmikin herkkuja ja pitää pienen lemmikkiin ehdollistetun äänen. Petalarmia voi käyttää petcapsule aplikaation videopuhelu näytöstä.
 
 
-### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
