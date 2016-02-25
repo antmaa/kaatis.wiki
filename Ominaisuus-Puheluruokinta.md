@@ -17,7 +17,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että voin seurata kun lemmikkni syö kun olen poissa kotoa_
+* _Käyttäjänä haluan, että voin seurata kun lemmikkini syö kun olen poissa kotoa_
 
 
 ### Käyttöliittymänäkymä/mock
