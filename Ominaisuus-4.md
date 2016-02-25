@@ -12,14 +12,13 @@ Videopuhelulla on ruokintatoiminto, jolla voi annostella lemmikille ruokaa ja se
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+* [Use Case](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-2-Ruokintalaitteen-asetuksien-s%C3%A4%C3%A4t%C3%A4minen)
 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan, että voin seurata kun lemmikkni syö kun olen poissa kotoa_
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
@@ -28,23 +27,10 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Käyttäjä näkee jatkuvasti ruudulla videokuvaa petcapsulesta
+* Aplikaatiosta voi annostella lemmikille ruokaa
 
 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
