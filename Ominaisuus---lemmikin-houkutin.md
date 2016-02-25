@@ -24,7 +24,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](file://storage/homes/K2408/Dox/Desktop/Capture.PNG)
+![](https://raw.githubusercontent.com/antmaa/BoulderPusher/master/Capture.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
