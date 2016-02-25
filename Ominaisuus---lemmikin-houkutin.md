@@ -33,15 +33,9 @@ Petalarm on pieni pattereilla toimiva lisälaite, joka sylkee lemmikin herkkuja 
 * petalarm lisälaitteessa on oltava virtaa. 
 * Laitteessa on myös oltava herkkuja.
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
 
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
-### Aikataulu/Roadmap
+
+
