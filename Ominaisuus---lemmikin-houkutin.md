@@ -15,7 +15,7 @@ Petalarm on pieni pattereilla toimiva lisälaite, joka sylkee lemmikin herkkuja 
 
 * _Lemmikki ei välttämättä jatkuvasti oleile petcapsule laitteen läheisyydessä tai kameran kantamissa, kun omistaja haluaa ottaa videoyhteyden petcapsuleen haluaa hän myös nähdä lemmikkinsä_
 * _Pet alarm vastaa tähän ongelmaan, lemmikki ehdollistetaan tiettyyn lemmikkiystävälliseen ääneen jolloin lisälaite sylkäisee pienen herkun ulos. Pet alarmin voi sijoittaa mihin vain itse päälaitteen läheisyyteen._
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
