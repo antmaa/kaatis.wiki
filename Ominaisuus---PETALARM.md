@@ -1,4 +1,4 @@
-# Lemmikin paikallehoukuttava lisälaite
+# PETALARM
 
 * Ominaisuuden vastuuhenkilö: Maaheimo Antti
 * Status (Ehdotus)
