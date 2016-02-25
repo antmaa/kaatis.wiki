@@ -1,6 +1,6 @@
 # Kameran kääntäminen
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Kimmo Oinonen
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
