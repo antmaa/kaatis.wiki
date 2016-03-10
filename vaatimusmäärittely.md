@@ -80,20 +80,11 @@ Tunnistetut asiakasprofiilit
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä! korvatkaa
-
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
-
-  * [Jarmo Järvinen, Yksityisyrittäjä](Asiakas tapaus 1)
-  * [Tiina Kääntäjä, Tulkki](Asiakas tapaus 2)
-  * [Marjatta Virtanen, Eläkeläinen](Asiakas tapaus 3)
-  * [Olga turzinat, "Yksityisyrittäjä"](Asiakas tapaus 4)
-  * [Ville Vihamieli, Hakkeri, Bad Man](Asiakas tapaus 5)
+  * [Jarmo Järvinen, 28, Yksityisyrittäjä](Asiakas tapaus 1)
+  * [Tiina Kääntäjä, 50, Tulkki](Asiakas tapaus 2)
+  * [Marjatta Virtanen, 75, Eläkeläinen](Asiakas tapaus 3)
+  * [Olga turzinat, 35, "Yksityisyrittäjä"](Asiakas tapaus 4)
+  * [Ville Vihamieli, 30, Hakkeri, Bad Man](Asiakas tapaus 5)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
