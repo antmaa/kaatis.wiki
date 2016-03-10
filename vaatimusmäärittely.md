@@ -20,15 +20,30 @@ Petcapsule OY
 
 ## Sisältö
 
-Will be made when ready.
-
+-Johdatus
+-Lyhyt tuote/palvelukuvaus/asiakastarina
+-Tilaaja
+-Toimittaja
+-Sidosryhmät
+-Asiakaspolku Pet Capsulen Ruokintaominaisuus
+-Asiakaspolku Videopuhelu
+-Tärkeimmät piirteet/ominaisuudet
+-Käyttötapaukset
+-Riskit
+-Yleiset vaatimukset
+-Käytettävyys
+-Prototyypin esittely
+-Luokkaehdokkaat ja -malli
+-Toiminta kuvaus
+-Sijoittelunäkymä
+-Tunnistetut riskit ja testikohteet
+-Lähteet
 
 ## Johdatus
 
   * Dokumentti käy läpi Petcapsulen tuotteen. 
   * Perehdytään Petcapsule tuotteen käyttämisen haasteisiin ja ominaisuuksiin. 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+  * Tärkeitä tietoja.
 
 ### Lyhyt tuote/palvelukuvaus/asiakastarina
 
@@ -44,20 +59,6 @@ Will be made when ready.
 
   * Petcapsule OY toimii nettikaupan voimalla, mahdollisesti toimittaa lemmikkikaupoille.
   
-
-### Aikataulu
-
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
-
-| Etappi | Alkaa | Loppuu | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Vaatimusmäärittelyn hiominen | --- | 6.2.2017 |  | P3 |
-
-
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
-
-
 ### Sidosryhmät (Stakeholders)
 
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
@@ -303,11 +304,10 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Riskiperustainen esi-testaussuunnitelma
 
-### Tunnistetut riskit ja testikohtee
+### Tunnistetut riskit ja testikohteet
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
-
 
 ##  Julkaisusuunnitelma ja priorisointi
 
