@@ -4,7 +4,7 @@
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## Pet Capsule-palvelun/ohjelmiston vaatimusmäärittely
 
 Dokumentin versionumero 0.1
 
