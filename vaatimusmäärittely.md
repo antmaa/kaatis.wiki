@@ -93,7 +93,7 @@ Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
   * [Tiina Kääntäjä, Tulkki](Asiakas tapaus 2)
   * [Marjatta Virtanen, Eläkeläinen](Asiakas tapaus 3)
   * [Olga turzinat, "Yksityisyrittäjä"](Asiakas tapaus 4)
-* [Ville Vihamieli, Hakkeri, Bad Man](Asiakas tapaus 5)
+  * [Ville Vihamieli, Hakkeri, Bad Man](Asiakas tapaus 5)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
