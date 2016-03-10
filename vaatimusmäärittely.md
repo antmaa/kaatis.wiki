@@ -20,24 +20,27 @@ Petcapsule OY
 
 ## Sisältö
 
+!! = Vaativat hiontaa
+
  * Johdatus
  * Lyhyt tuotekuvaus
  * Tilaaja
  * Toimittaja
  * Sidosryhmät
+ * Palvelun osa-aluejako !!
  * Asiakaspolku Pet Capsulen Ruokintaominaisuus
  * Asiakaspolku Videopuhelu
- * Tärkeimmät piirteet/ominaisuudet
+ * Tärkeimmät piirteet/ominaisuudet !!
  * Käyttötapaukset
  * Riskit
  * Yleiset vaatimukset
- * Käytettävyys
- * Prototyypin esittely
- * Luokkaehdokkaat ja -malli
- * Toiminta kuvaus
- * Sijoittelunäkymä
- * Tunnistetut riskit ja testikohteet
- * Lähteet
+ * Käytettävyys !!
+ * Prototyypin esittely !!
+ * Luokkaehdokkaat ja -malli !!
+ * Toiminta kuvaus !!
+ * Sijoittelunäkymä !!
+ * Riskiperustainen esi-testaussuunnitelma !!
+ * Lähteet !!
 
 ## Johdatus
 
