@@ -86,28 +86,19 @@ Tunnistetut asiakasprofiilit
 
 ![](https://www.lucidchart.com/publicSegments/view/a8a5e6e0-9408-4f8b-8b96-571dda1895b8/image.png)
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
- 
-
-
 ## Palvelun osa-aluejako (Service Domain areas)
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluihin.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+## Ohjelmiston osa-alueita/lohkoja?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
-
-ohjelmiston osa-alueita/lohkoja?
-
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Mobiiliapplikaatio
+  * Sisäänkirjautuminen
+  * Pilvipalvelu tallennetuille asetuksille
+  * Videopuhelut
+  * Kameravalvonta
+  * Ruokintaominaisuus
+  * Laskutus
 
 ## Tärkeimmät asiakaspolut 
 
