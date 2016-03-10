@@ -19,7 +19,7 @@ Kun käyttäjä avaa applikaation on ensimmäisessä ruudussa kirjautumisen jäl
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://raw.githubusercontent.com/antmaa/kaatis/master/Image.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
