@@ -20,24 +20,24 @@ Petcapsule OY
 
 ## Sisältö
 
--Johdatus
--Lyhyt tuote/palvelukuvaus/asiakastarina
--Tilaaja
--Toimittaja
--Sidosryhmät
--Asiakaspolku Pet Capsulen Ruokintaominaisuus
--Asiakaspolku Videopuhelu
--Tärkeimmät piirteet/ominaisuudet
--Käyttötapaukset
--Riskit
--Yleiset vaatimukset
--Käytettävyys
--Prototyypin esittely
--Luokkaehdokkaat ja -malli
--Toiminta kuvaus
--Sijoittelunäkymä
--Tunnistetut riskit ja testikohteet
--Lähteet
+*Johdatus
+*Lyhyt tuote/palvelukuvaus/asiakastarina
+*Tilaaja
+*Toimittaja
+*Sidosryhmät
+*Asiakaspolku Pet Capsulen Ruokintaominaisuus
+*Asiakaspolku Videopuhelu
+*Tärkeimmät piirteet/ominaisuudet
+*Käyttötapaukset
+*Riskit
+*Yleiset vaatimukset
+*Käytettävyys
+*Prototyypin esittely
+*Luokkaehdokkaat ja -malli
+*Toiminta kuvaus
+*Sijoittelunäkymä
+*Tunnistetut riskit ja testikohteet
+*Lähteet
 
 ## Johdatus
 
