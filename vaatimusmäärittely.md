@@ -89,10 +89,11 @@ Esimerkkejä! korvatkaa
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
-  * [Jarmo Järvinen](Asiakas tapaus 1)
-  * [Tiina Kääntäjä](Asiakas tapaus 2)
-  * [Marjatta Virtanen](Asiakas tapaus 3)
-  * [Olga turzinat](Asiakas tapaus 4)
+  * [Jarmo Järvinen, Yksityisyrittäjä](Asiakas tapaus 1)
+  * [Tiina Kääntäjä, Tulkki](Asiakas tapaus 2)
+  * [Marjatta Virtanen, Eläkeläinen](Asiakas tapaus 3)
+  * [Olga turzinat, "Yksityisyrittäjä"](Asiakas tapaus 4)
+* [Ville Vihamieli, Hakkeri, Bad Man](Asiakas tapaus 5)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
