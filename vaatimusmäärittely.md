@@ -21,7 +21,7 @@ Petcapsule OY
 ## Sisältö
 
  * Johdatus
- * Lyhyt tuote/palvelukuvaus/asiakastarina
+ * Lyhyt tuotekuvaus
  * Tilaaja
  * Toimittaja
  * Sidosryhmät
@@ -45,7 +45,7 @@ Petcapsule OY
   * Perehdytään Petcapsule tuotteen käyttämisen haasteisiin ja ominaisuuksiin. 
   * Tärkeitä tietoja.
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Lyhyt tuotekuvaus
 
   * Petcapsule on laite jolla käyttäjä voi etänä valvoa/ ruokkia lemmikkieläintään poissaollessaan.
   * Esimerkiksi asiakas haluaa nähdä lemmikillä kaiken olevan hyvin, matkatessaan maailmalla. Käyttäjä ei halua hankkia omaa henkilöä vahtimaan lemmikkiään. Petcapsule vastaa juuri tähän ongelmaan. Reaaliaikainen videokuva ja reaaliaikainen ruokkimis mahdollisuus, takaavat mielenrauhan pitkiksikin ajoiksi poissa kotoa
