@@ -156,9 +156,9 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
   * [Pallon heitto](https://github.com/antmaa/kaatis/wiki/Ominaisuus:-Pallon-heitto)
 
-### Ominaisuus 8: 
+### Ominaisuus 8: Laitteen valinta
 
-  * [Ominaisuus 8]()
+  * [Laitteen valinta](https://github.com/antmaa/kaatis/wiki/Ominaisuus-Laitteen-valinta)
 
 
 ## Käyttötapaukset
