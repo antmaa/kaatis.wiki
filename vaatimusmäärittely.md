@@ -33,7 +33,7 @@ Petcapsule OY
  * Tärkeimmät piirteet/ominaisuudet
  * Käyttötapaukset
  * Riskit
- * Yleiset vaatimukset
+ * !! Yleiset vaatimukset !!
  * !! Käytettävyys !!
  * !! Prototyypin esittely !!
  * !! Luokkaehdokkaat ja -malli !!
