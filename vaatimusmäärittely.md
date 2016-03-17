@@ -30,7 +30,7 @@ Petcapsule OY
  * !! Palvelun osa-aluejako !!
  * Asiakaspolku Pet Capsulen Ruokintaominaisuus
  * Asiakaspolku Videopuhelu
- * !! Tärkeimmät piirteet/ominaisuudet !!
+ * Tärkeimmät piirteet/ominaisuudet
  * Käyttötapaukset
  * Riskit
  * Yleiset vaatimukset
