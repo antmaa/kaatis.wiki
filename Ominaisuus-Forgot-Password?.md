@@ -12,14 +12,9 @@ Asiakkaalla on mahdollisuus palauttaa salasanansa, jos se on pässyt unohtumaan.
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
-
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Apua! Unohdin salasanani, enkä voi ruokkia Mustiani! Kunpa voisin jotenkin saada salasanani tietoon, ettei Musti näänny nälkään._
-#3
 
 ### Käyttöliittymänäkymä/mock
 
@@ -38,7 +33,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät rajaukset
 
 * Salasanaa ei saa lähettää väärään sähköpostiin
-
 
 ### Testauksessa huomioitavaa:
 
