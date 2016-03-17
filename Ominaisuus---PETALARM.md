@@ -19,7 +19,7 @@ Petalarm on pieni pattereilla toimiva lisälaite, joka sylkee lemmikin herkkuja 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://raw.githubusercontent.com/antmaa/BoulderPusher/master/Capture.PNG)
+![](https://raw.githubusercontent.com/antmaa/kaatis/master/CAM.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
