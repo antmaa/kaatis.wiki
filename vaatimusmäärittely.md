@@ -160,9 +160,9 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
   * [Laitteen valinta](https://github.com/antmaa/kaatis/wiki/Ominaisuus-Laitteen-valinta)
 
-### Ominaisuus 9:
+### Ominaisuus 9: Forgot Password
 
-  * [Ominaisuus 9]()
+  * [Forgot Password](https://github.com/antmaa/kaatis/wiki/Ominaisuus-Forgot-Password%3F)
 
 
 ## Käyttötapaukset
