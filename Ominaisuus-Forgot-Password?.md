@@ -1,4 +1,4 @@
-# Ominaisuus Forgot Password?
+# Forgot Password?
 
 * Ominaisuuden vastuuhenkilö: Tero
 * Hyväksytty
