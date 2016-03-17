@@ -24,7 +24,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://github.com/antmaa/kaatis/blob/master/CAM.PNG)
+![](https://raw.githubusercontent.com/antmaa/kaatis/master/CAM.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
