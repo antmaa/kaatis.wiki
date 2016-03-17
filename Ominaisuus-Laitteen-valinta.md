@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Jos käyttäjällä on monta petcapsule laitetta. Esimerkiksi kaksi lemmikkiä erillisissä huoneissa ruokinnan kannalta, pitää käyttäjän yhdellä käyttäjätunnuksella voida vaihtaa laitetta, jota ohjaa. Pää valikossa on aina ylävalikossa Devices vaihtoehto, laitteen vaihtamiseen.
+Jos käyttäjällä on monta petcapsule laitetta. Esimerkiksi kaksi lemmikkiä erillisissä huoneissa ruokinnan kannalta, pitää käyttäjän yhdellä käyttäjätunnuksella voida vaihtaa laitetta, jota ohjaa. Päävalikossa on aina yläpalkissa Devices vaihtoehto, laitteen vaihtamiseen.
 
 
 ### Käyttötapaukset (Use Cases)
