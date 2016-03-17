@@ -1,7 +1,7 @@
 # Kameran zoomaus
 
 * Ominaisuuden vastuuhenkilö: Kimmo Oinonen
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Status (Ehdotus)
 
 ### Kuvaus
 
@@ -10,17 +10,9 @@ Tällä ominaisuudella pystyy zoomaamaan kameraa videopuhelun aikana. Hyödyllin
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
-
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
 
 ### Käyttöliittymänäkymä/mock
 
