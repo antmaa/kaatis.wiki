@@ -160,6 +160,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
   * [Ominaisuus 8]()
 
+
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
@@ -180,9 +181,6 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
    * [Videopuhelun aloitus](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-3.-Videopuhelun-aloitus)
 
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ## Riskit  (Risks)
 
