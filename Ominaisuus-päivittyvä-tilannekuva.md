@@ -24,13 +24,12 @@ Kun käyttäjä avaa applikaation on ensimmäisessä ruudussa kirjautumisen jäl
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä näkee jatkuvasti ruudulla kameran viimeksi otetun kuvan.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Jos kamera ei syystä tai toisesta ole toiminnassa, näkyy ruudulla aina viimeksi tallennettu kuva.
+ 
 
 ### Ominaisuuteen liittyvät rajaukset
 
