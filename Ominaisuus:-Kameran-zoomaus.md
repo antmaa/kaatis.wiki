@@ -24,7 +24,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://raw.githubusercontent.com/antmaa/kaatis/master/CameraZoom.PNG)
+![](https://raw.githubusercontent.com/antmaa/kaatis/master/ZOOM.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
