@@ -24,7 +24,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Käyttöliittymänäkymä/mock
 
-![](https://raw.githubusercontent.com/antmaa/BoulderPusher/master/Capture.PNG)
+![](https://raw.githubusercontent.com/antmaa/kaatis/master/ZOOM.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
