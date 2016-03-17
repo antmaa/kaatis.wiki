@@ -128,35 +128,33 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
   * Mitä ovat oleelliset ominaiduudet ?
   * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Ominaisuus PETALARM
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * [PETALARM](https://github.com/antmaa/kaatis/wiki/Ominaisuus---PETALARM)
 
-### Ominaisuus 2
+### Ominaisuus Automaattinen ruuan annostelija
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * [Automaattinen ruuan annostelija](https://github.com/antmaa/kaatis/wiki/Ominaisuus-automaattinen-ruan-annostelija)
 
-### Ominaisuus 3
+### Ominaisuus Puheluruokinta
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * [Puheluruokinta](https://github.com/antmaa/kaatis/wiki/Ominaisuus-Puheluruokinta)
 
-### Ominaisuus 4
+### Ominaisuus Päivittyvä tilannekuva
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * [Päivittyvä tilannekuva](https://github.com/antmaa/kaatis/wiki/Ominaisuus-p%C3%A4ivittyv%C3%A4-tilannekuva)
+
+### Ominaisuus Kameran kääntäminen
+
+  * [Kameran kääntäminen](https://github.com/antmaa/kaatis/wiki/Ominaisuus:-Kameran-k%C3%A4%C3%A4nt%C3%A4minen)
+
+### Ominaisuus Kameran zoomaus
+
+  * [Kameran zoomaus](https://github.com/antmaa/kaatis/wiki/Ominaisuus:-Kameran-zoomaus)
+
+### Ominaisuus Pallon heitto
+
+  * [Pallon heitto](https://github.com/antmaa/kaatis/wiki/Ominaisuus:-Pallon-heitto)
 
 ## Käyttötapaukset
 
