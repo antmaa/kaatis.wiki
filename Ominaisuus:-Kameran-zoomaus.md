@@ -26,6 +26,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/ZOOM.PNG)
 
+[Linkki applikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
+
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
