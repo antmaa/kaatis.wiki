@@ -29,8 +29,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+Zoomaus tapahtuu painamalla ensin näyttöä jolloin siihen ilmestyy palkki. Palkin avulla käyttäjä saa suurennettua ja pienennettyä kameran kuvaamaa näkymää.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
