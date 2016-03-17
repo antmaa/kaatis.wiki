@@ -27,7 +27,7 @@ Petcapsule OY
  * Tilaaja
  * Toimittaja
  * Sidosryhmät
- * !! Palvelun osa-aluejako !!
+ * Palvelun osa-aluejako
  * Asiakaspolku Pet Capsulen Ruokintaominaisuus
  * Asiakaspolku Videopuhelu
  * Tärkeimmät piirteet/ominaisuudet
