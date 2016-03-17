@@ -20,6 +20,7 @@ Kun käyttäjä avaa applikaation on ensimmäisessä ruudussa kirjautumisen jäl
 ### Käyttöliittymänäkymä/mock
 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/Image.PNG)
+[Linkki aplikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
