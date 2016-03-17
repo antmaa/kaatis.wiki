@@ -15,7 +15,7 @@ Kun käyttäjä avaa applikaation on ensimmäisessä ruudussa kirjautumisen jäl
 
 * _Jos käyttäjä haluaa nopeasti tarkistaa eläimensä hengissäolon tuo kuva tilanteesta turvaa_
 
-#3
+
 
 ### Käyttöliittymänäkymä/mock
 
@@ -33,15 +33,5 @@ Kun käyttäjä avaa applikaation on ensimmäisessä ruudussa kirjautumisen jäl
 * Jos kamera ei syystä tai toisesta ole toiminnassa, näkyy ruudulla aina viimeksi tallennettu kuva.
  
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
 
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
