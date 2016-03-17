@@ -34,20 +34,9 @@ Jos käyttäjällä on monta petcapsule laitetta. Esimerkiksi kaksi lemmikkiä e
 * Käyttäjällä on oltava laite.
 
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
 
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
 
 
-### Aikataulu/Roadmap
+
+
