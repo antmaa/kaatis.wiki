@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Laitteen valinta
 
 * Ominaisuuden vastuuhenkilö: Maaheimo Antti
 * Status (Ehdotus)
@@ -10,7 +10,7 @@ Jos käyttäjällä on monta petcapsule laitetta. Esimerkiksi kaksi lemmikkiä e
 
 ### Käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+
 
 * Esimerkiksi asiakkaalla on kissa ja koira. Kumpikaan eivät tule toimeen, omistajan poissaollessa. Asiakas ostaa kaksi laitetta ja lukitsee lemmikit erillisiin huoneisiin petcapsulen kanssa. Yhdellä käyttäjätunnuksella asiakas voi seurata molempia eläimiä.
 
@@ -19,7 +19,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * __
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Käyttäjällä voi olla monia lemmikkejä_
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -31,8 +31,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjällä on oltava laite.
+
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
