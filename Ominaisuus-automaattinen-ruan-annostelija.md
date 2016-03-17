@@ -21,6 +21,8 @@ Ruan automatisoitu annostelija, vaikka petcapsule sisältääkin manuaalisen ruo
 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/BETTER%20FOOD.PNG)
 
+[Linkki applikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
+
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
