@@ -47,4 +47,5 @@ Toista seuraavat testiaskeleet ruokintalaitteen annoskooilla 50 grammaa, 150 gra
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Kone annosteli oikean määrän ruokaa +-5 grammaa
+
 FAIL Kone jumiutui tai ei toiminut aplikaatiosta
