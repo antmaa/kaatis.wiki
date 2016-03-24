@@ -1,54 +1,50 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : PCPR102
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Tero
+  * Testitapauksen hyväksyjä: Tero
+  * Luontipvm : 12.03.2016
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 1.1 - 24.03.2016 - Tero - pohjaan tehty kosmeettisia muutoksia
+* versio 1.0 - 12.03.2016 - Tero - testitapaus hyväksytty
+* versio 0.1 - 12.03.2016 - Tero - testitapaus luotu
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Kokeillaan, että ruokintakone osaa annostella oikean määrän ruokaa, sekä toimii aplikaatiosta käsin.
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Löytää mahdolliset viat ruokintalaitteen toimivuudessa ja korjata ne.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: Koneen toimiminen moitteettomasti aplikaatiota käytettäessä
+  * Käyttötapaus: [Käyttötapaus 2 Ruokintalaitteen asetuksien säätäminen](Asetuksien säätäminen)
+  * Ominaisuus: [Ominaisuus Puheluruokinta](Puheluruokinta)
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Aplikaatio on käynnistetty ja ruokintalaitteen ruokasäiliö on täytetty.
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
- 3. Kirjaudu ulos palvelusta
+Toista seuraavat testiaskeleet ruokintalaitteen annoskooilla 50 grammaa, 150 grammaa ja 300 grammaa
+ 1. Aktivoi kone aplikaatiosta
+ 2. Mittaa annosteltu ruokamäärä
+ 3. Tarkista ettei mikään ole mennyt rikki
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* Kone ei saa jumiutua missään vaiheessa
+ * *Huomioi:* Annosteluun ei saa kulua enemmän kuin 5 sekuntia
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+ - Annostelu onnistui aplikaatiosta ja kone ei jumiutunut.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Kone annosteli oikean määrän ruokaa +-5 grammaa
+FAIL Kone jumiutui tai ei toiminut aplikaatiosta
