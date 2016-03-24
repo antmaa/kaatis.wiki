@@ -46,4 +46,5 @@ esim
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Jokainen laite yhdistyi ja katkaisi yhteyden sujuvasti.
+
 FAIL Joko yhdistymistä ei tapahtunut tai yhteyden katkaisu ei onnistunut.
