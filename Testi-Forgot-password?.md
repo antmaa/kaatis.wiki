@@ -1,8 +1,8 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Maaheimo
+  * Testitapauksen hyväksyjä: Antti
+  * Luontipvm : 24.03.2016
 
 ### Päivityshistoria
 
