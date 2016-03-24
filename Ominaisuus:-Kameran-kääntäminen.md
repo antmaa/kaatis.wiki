@@ -36,8 +36,7 @@ PetCapsulessa on videopuhelu toiminto. Tätä ominaisuutta voidaan käyttää ka
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
+[Linkki testitapaukseen](https://github.com/antmaa/kaatis/wiki/Testitapaus-kameran-k%C3%A4%C3%A4nt%C3%A4minen)
 
 
 ### Aikataulu/Roadmap
