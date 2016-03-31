@@ -23,18 +23,18 @@ Petcapsule OY
 !! = Vaativat hiontaa
 
  * Johdatus
- * Lyhyt tuotekuvaus
- * Tilaaja
- * Toimittaja
- * Sidosryhmät
- * Palvelun osa-aluejako
- * Asiakaspolku Pet Capsulen Ruokintaominaisuus
- * Asiakaspolku Videopuhelu
+ * Asiakasprofiilit (Customer Profiles)
+ * Sidosryhmäkartta (Stakeholder map)
+ * Yleinen palvelun asiakaspolku (General Customer Journey)
+ * Palvelun osa-aluejako (Service Domain areas)
+ * Tärkeimmät asiakaspolut 
  * !! Tärkeimmät piirteet/ominaisuudet !!
  * Käyttötapaukset
  * !! Yleiset vaatimukset !!
- * !! Prototyypin esittely !!
- * !! Lähteet !!
+ * Käyttöliittymä prototyyppi
+ * Julkaisusuunnitelma ja priorisointi
+ * Priorisointi
+ * !! Standardit ja lähteet !!
 
 ## Johdatus
 
