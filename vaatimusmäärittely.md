@@ -195,6 +195,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |YVA0010| Pet Capsulen on kestettävä lemmikin paino vähintään 60 kg asti | tekninen |  Björkman | P1 |
 |YVA0011| Käyttäjällä on oltava nettiyhteys | tekninen |  Oinonen | P1 |
 |YVA0012| Käyttäjällä on oltava tietokone tai jokin mobiililaite | tekninen |  Oinonen | P1 |
+|YVA0013| PetCapsulessa on oltava tarpeeksi tarkka kamera | tekninen |  Oinonen | P2 |
 
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
