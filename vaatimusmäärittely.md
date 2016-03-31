@@ -189,6 +189,11 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | Maaheimo | P1 |
 |YVA0002| Palvelun täytyy toimia Windows Phonessa ja iPhonessa | totetutus |  Maaheimo | P2 |
 |YVA0003| Palvelun täytyy toimia tietokoneella minimissään Windows 7:ssä | toteutus |  Maaheimo | P3 |
+|YVA0003| Laitteen paketissa on oltava yksilöllinen koodi | toteutus |  Maaheimo | P3 |
+|YVA0003| Käyttäjällä on oltava toimiva sähköposti | toteutus |  Maaheimo | P3 |
+|YVA0003| Käyttäjän tilassa on oltava laitteelle virtaa. | toteutus |  Maaheimo | P3 |
+|YVA0003| PETALARM laitteessa on oltava virrallisia pattereita | toteutus |  Maaheimo | P3 |
+
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
