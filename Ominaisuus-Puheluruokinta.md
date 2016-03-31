@@ -34,3 +34,7 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Testauksessa huomioitavaa:
 
 * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+
+### Testaus
+
+[Linkki testitapaukseen](https://github.com/antmaa/kaatis/wiki/Testi-Puheluruokinta)
