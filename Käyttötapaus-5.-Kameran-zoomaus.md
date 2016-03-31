@@ -22,6 +22,7 @@ Käyttötapauksessa käyttäjä zoomaa kameran kuvaamaa kuvaa videopuhelun aikan
   * 3	Käyttäjä laittaa videopuhelun päälle.
 (P1)
   * 4	Kun videopuhelu on päällä käyttäjä zoomaa kameran avulla ja voi katsella lemmikkinsä toimia, vaikka lemmikki ei olisikaan PetCapsule-boksin välittömässä läheisyydessä.
+(P2)
   * 5	Käyttäjä lopettaa videopuhelun ja sulkee PetCapsule-sovelluksen.
 
 ### Poikkeukset
