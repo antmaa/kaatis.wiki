@@ -38,4 +38,4 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ## Testaus
 
-[Linkki testaukseen](Testi Forgot password?)
+[Linkki testaukseen](https://github.com/antmaa/kaatis/wiki/Testi-Forgot-password%3F)
