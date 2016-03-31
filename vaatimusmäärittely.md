@@ -186,17 +186,21 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa ja iPhonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia tietokoneella minimissään Windows 7:ssä | toteutus |  "ASAP"-tuotantotiimi | P3 |
+|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | Maaheimo | P1 |
+|YVA0002| Palvelun täytyy toimia Windows Phonessa ja iPhonessa | totetutus |  Maaheimo | P2 |
+|YVA0003| Palvelun täytyy toimia tietokoneella minimissään Windows 7:ssä | toteutus |  Maaheimo | P3 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001| Kameralle täytyy ulla esteetön kääntymis alue | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0002| Käyttäjä voi pyytää salasanaansa sähköpostiinsa  | Toiminnnallinen |  Antti Maaheimo | P5 |
+|VAT0003| Ruokinta laitteessa on oltava ruokaa toimiakseen | Toiminnnallinen |  Antti Maaheimo | P3 |
+|VAT0004| PETALARM lisälaitteessa on oltava virtaa | Toiminnnallinen |  Antti Maaheimo | P3 |
+|VAT0005| Ruokaannostelun ruoka-annosten on oltava ruokavaraston sallimissa mitoissa | Toiminnnallinen |  Antti Maaheimo | P3 |
+|VAT0006|  | Toiminnnallinen |  Antti Maaheimo | P3 |
+|VAT0007| PETALARM laitteessa on oltava herkkuja| Toiminnnallinen |  Antti Maaheimo | P3 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
@@ -208,8 +212,10 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  Maaheimo | P5 |
+|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  Maaheimo | P3 |
+|VAL0203| Palvelun pitää skaalautua kaikille laitteille | Skaalautuvuus |  Maaheimo | P3 |
+|VAL0203| Käyttäjätunnukseen voi yhdistää yli kymmenen laitetta | Tietoturva |  Maaheimo | P3 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
