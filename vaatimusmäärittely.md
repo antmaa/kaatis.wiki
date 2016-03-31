@@ -115,7 +115,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 ### Asiakaspolku Pet Capsulen Ruokintaominaisuus
 
-![](https://www.lucidchart.com/publicSegments/view/bdeeb6f0-6248-4185-a5fe-b7be382d70eb/image.png)
+![](https://raw.githubusercontent.com/antmaa/kaatis/master/Pet%20Capsule%20Ruokkiminen.PNG)
 
 ### Asiakaspolku Videopuhelu
 
