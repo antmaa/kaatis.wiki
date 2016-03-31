@@ -18,8 +18,6 @@ PetCapsuleen on mahdollista hankkia pallonheittokone. Sillä voi heittää pallo
 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/Pallonheittokone.PNG)
 
-[Linkki aplikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
