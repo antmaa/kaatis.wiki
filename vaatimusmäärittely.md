@@ -200,8 +200,8 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti |
+|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAT0001| Kameralle täytyy ulla esteetön kääntymis alue | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 |VAT0002| Käyttäjä voi pyytää salasanaansa sähköpostiinsa  | Toiminnnallinen |  Antti Maaheimo | P5 |
 |VAT0003| Ruokinta laitteessa on oltava ruokaa toimiakseen | Toiminnnallinen |  Antti Maaheimo | P3 |
@@ -209,6 +209,9 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |VAT0005| Ruokaannostelun ruoka-annosten on oltava ruokavaraston sallimissa mitoissa | Toiminnnallinen |  Antti Maaheimo | P3 |
 |VAT0006|  | Toiminnnallinen |  Antti Maaheimo | P3 |
 |VAT0007| PETALARM laitteessa on oltava herkkuja| Toiminnnallinen |  Antti Maaheimo | P3 |
+|VAT0008| Lemmikki ei voi murtautua ruokasäiliöön | Toiminnallinen |  Björkman | P2 |
+|VAT0009| Aplikaatio ei saa kaatua enemmässä kuin 0,9% käyttötapauksista | Toiminnallinen|  Björkman | P1 |
+|VAT0010| Pet Capsulen on kestettävä sadetta ja kylmää | Toiminnallinen |  Björkman | P2 |
 
  
 
