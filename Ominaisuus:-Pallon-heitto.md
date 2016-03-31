@@ -34,11 +34,6 @@ PetCapsuleen on mahdollista hankkia pallonheittokone. Sillä voi heittää pallo
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
+### Testaus
 
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
+[Linkki testitapaukseen](https://github.com/antmaa/kaatis/wiki/Testi-Pallon-heitto)
