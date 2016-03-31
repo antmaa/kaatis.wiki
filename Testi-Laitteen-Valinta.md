@@ -16,8 +16,8 @@ Monien laitteiden managointi onnistuu sulavasti.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
+    
+  
   * Ominaisuus: [Ominaisuus Laitteen Valinta](Ominaisuus Laitteen Valinta)
 
 ### Alkutilanne (Pre-state): 
