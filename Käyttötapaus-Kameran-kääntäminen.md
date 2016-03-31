@@ -7,11 +7,9 @@ Käyttäjä kääntää videopuhelun aikana toimivaa kameraa.
   * 31.3.2016 / Versio	1.0
   * Käyttötapaus kuuluu prosessiin, jossa käyttäjä voi kääntää kameraa videopuhelun aikana ja seurata lemmikkiään.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Käyttäjä	Luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot	
 
