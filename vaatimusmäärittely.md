@@ -32,7 +32,7 @@ Petcapsule OY
  * Asiakaspolku Videopuhelu
  * !! Tärkeimmät piirteet/ominaisuudet !!
  * Käyttötapaukset
- * Yleiset vaatimukset 
+ * !! Yleiset vaatimukset !!
  * !! Prototyypin esittely !!
  * !! Lähteet !!
 
