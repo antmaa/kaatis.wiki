@@ -34,7 +34,8 @@ Jos käyttäjällä on monta petcapsule laitetta. Esimerkiksi kaksi lemmikkiä e
 * Käyttäjällä on oltava laite.
 
 
-
+##Testaus
+[Linkki testaukseen](Testi Laitteen valinta)
 
 
 
