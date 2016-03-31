@@ -24,10 +24,10 @@ Petcapsule OY
  * Yleinen palvelun asiakaspolku (General Customer Journey)
  * Palvelun osa-aluejako (Service Domain areas)
  * Tärkeimmät asiakaspolut 
- * !! Tärkeimmät piirteet/ominaisuudet !!
+ * Tärkeimmät piirteet/ominaisuudet
  * Käyttötapaukset
  * !! Yleiset vaatimukset !!
- * !! Käyttöliittymä prototyyppi !!
+ * Käyttöliittymä prototyyppi
  * Julkaisusuunnitelma ja priorisointi
  * Priorisointi
  * !! Standardit ja lähteet !!
