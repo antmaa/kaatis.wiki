@@ -196,7 +196,8 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |YVA0011| Käyttäjällä on oltava nettiyhteys | toteutus |  Oinonen | P1 |
 |YVA0012| Käyttäjällä on oltava tietokone tai jokin mobiililaite | toteutus |  Oinonen | P1 |
 |YVA0013| PetCapsulessa on oltava tarpeeksi tarkka kamera | tekninen |  Oinonen | P2 |
-
+|YVA0014| PetCapsulen on toimittava langattomassa verkossa | tekninen |  Oinonen | P1 |
+|YVA0015| PetCapsulessa on oltava paikka nettikaapelille | tekninen |  Oinonen | P2 |
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
