@@ -203,7 +203,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 | Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti |
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| Kameralle täytyy ulla esteetön kääntymis alue | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
+|VAT0001| Kameralle täytyy olla esteetön kääntymisalue | Toiminnnallinen | Oinonen | P1 |
 |VAT0002| Käyttäjä voi pyytää salasanaansa sähköpostiinsa  | Toiminnnallinen |  Antti Maaheimo | P5 |
 |VAT0003| Ruokinta laitteessa on oltava ruokaa toimiakseen | Toiminnnallinen |  Antti Maaheimo | P3 |
 |VAT0004| PETALARM lisälaitteessa on oltava virtaa | Toiminnnallinen |  Antti Maaheimo | P3 |
