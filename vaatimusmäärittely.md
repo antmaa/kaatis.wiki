@@ -118,10 +118,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
+  
 ### Ominaisuus 1: PETALARM
 
   * [PETALARM](https://github.com/antmaa/kaatis/wiki/Ominaisuus---PETALARM)
@@ -182,7 +179,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 ## Yleiset vaatimukset (Functional Requirements)
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
+  
 
 | Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -208,12 +205,12 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |VAT0006|  | Toiminnnallinen |  Antti Maaheimo | P3 |
 |VAT0007| PETALARM laitteessa on oltava herkkuja| Toiminnnallinen |  Antti Maaheimo | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+ 
 
 
 ## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
 
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
+ 
 
 | Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
@@ -233,26 +230,17 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 ### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+   [Linkki aplikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
   
 
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
-### Toiminta kuvaus (Sequence Diagram)
 
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
 
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-## Riskiperustainen esi-testaussuunnitelma
 
-### Tunnistetut riskit ja testikohteet
 
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
 
 ##  Julkaisusuunnitelma ja priorisointi
 
@@ -269,17 +257,12 @@ Toiminnallisuudet ja toteuttamisjärjestys
   *     
 
 
-### Priorisointi 
 
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
 
 ## Standardit ja lähteet
 
-  * ISTQB
-  * IPMA
-  * etc..
+
 
 
 
