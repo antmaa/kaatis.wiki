@@ -87,7 +87,7 @@ Tunnistetut asiakasprofiilit
 
 Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluihin.
 
-## Ohjelmiston osa-alueita/lohkoja?
+## Ohjelmiston osa-alueita
 
   * Mobiiliapplikaatio
   * Sisäänkirjautuminen
