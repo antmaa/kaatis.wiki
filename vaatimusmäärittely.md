@@ -175,7 +175,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Rekisteröityminen](Käyttötapaus 1. Laitteen yhdistäminen käyttäjään)
 
 ### Käyttötapaus 2
 
