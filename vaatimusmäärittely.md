@@ -6,7 +6,7 @@
 
 ## Pet Capsule-palvelun/ohjelmiston vaatimusmäärittely
 
-Dokumentin versionumero 0.1
+Dokumentin versionumero 54.1
 
 ### Materiaalin luokittelu
 
@@ -32,14 +32,8 @@ Petcapsule OY
  * Asiakaspolku Videopuhelu
  * Tärkeimmät piirteet/ominaisuudet
  * Käyttötapaukset
- * Riskit
- * !! Yleiset vaatimukset !!
- * !! Käytettävyys !!
+ * Yleiset vaatimukset 
  * !! Prototyypin esittely !!
- * !! Luokkaehdokkaat ja -malli !!
- * !! Toiminta kuvaus !!
- * !! Sijoittelunäkymä !!
- * !! Riskiperustainen esi-testaussuunnitelma !!
  * !! Lähteet !!
 
 ## Johdatus
@@ -186,11 +180,6 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
    * [Videopuhelun aloitus](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-3.-Videopuhelun-aloitus)
 
 
-## Riskit  (Risks)
-
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
-
 ## Yleiset vaatimukset (Functional Requirements)
 
   * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
@@ -237,12 +226,6 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
    * Linkit prototyyppi ympäristöön
    * Tarvittavat tiedot prototyypin tarkasteluun
-
-
-## Palvelun/ohjelmiston arkkitehtuuri
-
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
   
 
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
