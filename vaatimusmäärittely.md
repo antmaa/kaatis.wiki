@@ -184,7 +184,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
   * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | Maaheimo | P1 |
 |YVA0002| Palvelun täytyy toimia Windows Phonessa ja iPhonessa | totetutus |  Maaheimo | P2 |
@@ -193,11 +193,12 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |YVA0003| Käyttäjällä on oltava toimiva sähköposti | toteutus |  Maaheimo | P3 |
 |YVA0003| Käyttäjän tilassa on oltava laitteelle virtaa. | toteutus |  Maaheimo | P3 |
 |YVA0003| PETALARM laitteessa on oltava virrallisia pattereita | toteutus |  Maaheimo | P3 |
+|YVA0003| Käyttäjällä on oltava jatkuva yhteys nettiin käyttäessä aplikaatiota | toteutus |  Maaheimo | P3 |
 
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAT0001| Kameralle täytyy ulla esteetön kääntymis alue | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 |VAT0002| Käyttäjä voi pyytää salasanaansa sähköpostiinsa  | Toiminnnallinen |  Antti Maaheimo | P5 |
@@ -214,7 +215,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
   * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  Maaheimo | P5 |
