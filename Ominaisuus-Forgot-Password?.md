@@ -36,6 +36,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * Salasanaa ei saa lähettää väärään sähköpostiin
 
-### Testauksessa huomioitavaa:
+## Testaus
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+[Linkki testaukseen](Testi Forgot password)
