@@ -33,10 +33,6 @@ PetCapsulessa on videopuhelu toiminto. Tätä ominaisuutta voidaan käyttää ka
 
 * Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
 
-
-### Testauksessa huomioitavaa:
+### Testaus
 
 [Linkki testitapaukseen](https://github.com/antmaa/kaatis/wiki/Testi-Kameran-k%C3%A4%C3%A4nt%C3%A4minen)
-
-
-### Aikataulu/Roadmap
