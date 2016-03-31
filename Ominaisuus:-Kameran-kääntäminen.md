@@ -10,6 +10,7 @@ PetCapsulessa on videopuhelu toiminto. Tätä ominaisuutta voidaan käyttää ka
 
 ### Käyttötapaukset (Use Cases)
 
+[Linkki käyttötapaukseen](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-Kameran-k%C3%A4%C3%A4nt%C3%A4minen)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
