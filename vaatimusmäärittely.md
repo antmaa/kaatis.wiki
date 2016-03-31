@@ -186,11 +186,13 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | Maaheimo | P1 |
 |YVA0002| Palvelun täytyy toimia Windows Phonessa ja iPhonessa | totetutus |  Maaheimo | P2 |
 |YVA0003| Palvelun täytyy toimia tietokoneella minimissään Windows 7:ssä | toteutus |  Maaheimo | P3 |
-|YVA0003| Laitteen paketissa on oltava yksilöllinen koodi | toteutus |  Maaheimo | P3 |
-|YVA0003| Käyttäjällä on oltava toimiva sähköposti | toteutus |  Maaheimo | P3 |
-|YVA0003| Käyttäjän tilassa on oltava laitteelle virtaa. | toteutus |  Maaheimo | P3 |
-|YVA0003| PETALARM laitteessa on oltava virrallisia pattereita | toteutus |  Maaheimo | P3 |
-|YVA0003| Käyttäjällä on oltava jatkuva yhteys nettiin käyttäessä aplikaatiota | toteutus |  Maaheimo | P3 |
+|YVA0004| Laitteen paketissa on oltava yksilöllinen koodi | toteutus |  Maaheimo | P3 |
+|YVA0005| Käyttäjällä on oltava toimiva sähköposti | toteutus |  Maaheimo | P3 |
+|YVA0006| Käyttäjän tilassa on oltava laitteelle virtaa. | toteutus |  Maaheimo | P3 |
+|YVA0007| PETALARM laitteessa on oltava virrallisia pattereita | toteutus |  Maaheimo | P3 |
+|YVA0008| Pet Capsulen on saatava yhteys pilvipalveluun | tekninen |  Björkman | P2 |
+|YVA0009| Pilvipalvelun on oltava tarpeeksi järeä | tekninen |  Björkman | P1 |
+|YVA0010| Pet Capsulen on kestettävä lemmikin paino vähintään 60 kg asti | tekninen |  Björkman | P1 |
 
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
