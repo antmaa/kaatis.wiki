@@ -37,8 +37,7 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 esim
  * *Huomioi:*  Käyttäjä saa varmasti OIKEAN salasanan
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+
 
 ### Testin lopputilanne (End-State)
 
@@ -47,5 +46,6 @@ esim
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Salasana toimii
-FAIL UUsi salasana ei toimi kyseisellä käyttäjätunnuksella
+PASS Salasana saapuu käyttäjälle ja salasana toimii
+
+FAIL Uusi salasana ei saavu käyttäjälle tai salasana ei toimi kyseisellä käyttäjätunnuksella
