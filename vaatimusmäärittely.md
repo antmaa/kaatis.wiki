@@ -221,15 +221,17 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
  
 
-| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti |
+|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  Maaheimo | P5 |
 |VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  Maaheimo | P3 |
-|VAL0203| Palvelun pitää skaalautua kaikille laitteille | Skaalautuvuus |  Maaheimo | P3 |
-|VAL0203| Käyttäjätunnukseen voi yhdistää yli kymmenen laitetta | Tietoturva |  Maaheimo | P3 |
-|VAL0203| Laitteisiin ei ole mahdollista yhdistää ilman koodia | Tietoturva |  Maaheimo | P3 |
-|VAL0203| Aplikaatio miellyttää kaikkien käyttäjien silmiä | Tietoturva |  Maaheimo | P3 |
+|VAL0204| Palvelun pitää skaalautua kaikille laitteille | Skaalautuvuus |  Maaheimo | P3 |
+|VAL0205| Käyttäjätunnukseen voi yhdistää yli kymmenen laitetta | Tietoturva |  Maaheimo | P3 |
+|VAL0206| Laitteisiin ei ole mahdollista yhdistää ilman koodia | Tietoturva |  Maaheimo | P3 |
+|VAL0207| Aplikaatio miellyttää kaikkien käyttäjien silmiä | Tietoturva |  Maaheimo | P3 |
+|VAL0208| Pet Capsule on saatavilla eri väreissä | Ulkonäkö |  Björkman | P3 |
+|VAL0209| Pet Capsulessa ei saa olla teräviä kulmia | Ulkonäkö |  Björkman | P2 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
