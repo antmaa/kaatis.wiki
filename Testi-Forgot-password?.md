@@ -26,8 +26,7 @@ Siirrytään Ohjelman alkunätöltä ForgorPassword ikkunaan.
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
+
  1. Annetaan olemassa olevan käyttäjätunnuksen vaadittavat tiedot ikkunaan.
  2. Tarkistetaan kyseisen käyttäjätunnuksen sähköposti.
  3. Varmistetaan saapunut salasana oikeaksi.
