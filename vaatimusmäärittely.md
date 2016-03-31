@@ -1,9 +1,6 @@
 # Dokumentista
 
 
-
-
-
 ## Pet Capsule-palvelun/ohjelmiston vaatimusmäärittely
 
 Dokumentin versionumero 54.1
@@ -15,7 +12,6 @@ Salattu/Julkinen
 ### Oikeudet
 
 Petcapsule OY
-
 
 
 ## Sisältö
@@ -31,10 +27,11 @@ Petcapsule OY
  * !! Tärkeimmät piirteet/ominaisuudet !!
  * Käyttötapaukset
  * !! Yleiset vaatimukset !!
- * Käyttöliittymä prototyyppi
+ * !! Käyttöliittymä prototyyppi !!
  * Julkaisusuunnitelma ja priorisointi
  * Priorisointi
  * !! Standardit ja lähteet !!
+
 
 ## Johdatus
 
@@ -66,6 +63,7 @@ Petcapsule OY
 
 Tunnistetut asiakasprofiilit 
 
+
 ## Asiakasprofiilit (Customer Profiles)
 
   * [Jarmo Järvinen, 28, Yksityisyrittäjä](Asiakas tapaus 1)
@@ -79,13 +77,16 @@ Tunnistetut asiakasprofiilit
 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/Capsule%20Stakeholder%20Map2.png)
 
+
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
 ![](https://www.lucidchart.com/publicSegments/view/a8a5e6e0-9408-4f8b-8b96-571dda1895b8/image.png)
 
+
 ## Palvelun osa-aluejako (Service Domain areas)
 
 Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluihin.
+
 
 ## Ohjelmiston osa-alueita
 
@@ -97,6 +98,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
   * Ruokintaominaisuus
   * Laskutus
 
+
 ## Tärkeimmät asiakaspolut 
 
   * Asiakaspolut ovat kuvattuna Persoonan Jarmo näkökulmasta
@@ -104,8 +106,6 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
 ![](https://www.lucidchart.com/publicSegments/view/3435fd99-1513-40a2-8026-87a1ab29096d/image.png)
-
-
 
 ### Asiakaspolku Pet Capsulen Ruokintaominaisuus
 
