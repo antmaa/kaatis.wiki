@@ -4,7 +4,6 @@
   * Testitapauksen hyväksyjä: Antti
   * Luontipvm : 24.03.2016
 
-### Päivityshistoria
 
 
 
