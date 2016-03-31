@@ -181,7 +181,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
   
 
-| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | Maaheimo | P1 |
 |YVA0002| Palvelun täytyy toimia Windows Phonessa ja iPhonessa | totetutus |  Maaheimo | P2 |
@@ -195,7 +195,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAT0001| Kameralle täytyy ulla esteetön kääntymis alue | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
 |VAT0002| Käyttäjä voi pyytää salasanaansa sähköpostiinsa  | Toiminnnallinen |  Antti Maaheimo | P5 |
@@ -212,7 +212,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
  
 
-| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | Vastuullinen | Prioriteetti | 
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
 |VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  Maaheimo | P5 |
