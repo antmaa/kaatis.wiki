@@ -181,8 +181,8 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
   
 
-| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti | Prioriteetti | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+| Vaatimus ID | Kuvaus | Tyyppi | Vastuullinen | prioriteetti | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|
 |YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | Maaheimo | P1 |
 |YVA0002| Palvelun täytyy toimia Windows Phonessa ja iPhonessa | totetutus |  Maaheimo | P2 |
 |YVA0003| Palvelun täytyy toimia tietokoneella minimissään Windows 7:ssä | toteutus |  Maaheimo | P3 |
