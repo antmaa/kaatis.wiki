@@ -193,6 +193,8 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |YVA0008| Pet Capsulen on saatava yhteys pilvipalveluun | tekninen |  Björkman | P2 |
 |YVA0009| Pilvipalvelun on oltava tarpeeksi järeä | tekninen |  Björkman | P1 |
 |YVA0010| Pet Capsulen on kestettävä lemmikin paino vähintään 60 kg asti | tekninen |  Björkman | P1 |
+|YVA0011| Käyttäjällä on oltava nettiyhteys | tekninen |  Oinonen | P1 |
+|YVA0012| Käyttäjällä on oltava tietokone tai jokin mobiililaite | tekninen |  Oinonen | P1 |
 
 
 ## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
