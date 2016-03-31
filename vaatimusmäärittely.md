@@ -208,7 +208,6 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |VAT0003| Ruokinta laitteessa on oltava ruokaa toimiakseen | Toiminnnallinen |  Antti Maaheimo | P3 |
 |VAT0004| PETALARM lisälaitteessa on oltava virtaa | Toiminnnallinen |  Antti Maaheimo | P3 |
 |VAT0005| Ruokaannostelun ruoka-annosten on oltava ruokavaraston sallimissa mitoissa | Toiminnnallinen |  Antti Maaheimo | P3 |
-|VAT0006|  | Toiminnnallinen |  Antti Maaheimo | P3 |
 |VAT0007| PETALARM laitteessa on oltava herkkuja| Toiminnnallinen |  Antti Maaheimo | P3 |
 |VAT0008| Lemmikki ei voi murtautua ruokasäiliöön | Toiminnallinen |  Björkman | P2 |
 |VAT0009| Aplikaatio ei saa kaatua enemmässä kuin 0,9% käyttötapauksista | Toiminnallinen|  Björkman | P1 |
