@@ -7,7 +7,7 @@ Dokumentin versionumero 54.1
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 
