@@ -16,8 +16,6 @@ Petcapsule OY
 
 ## Sisältö
 
-!! = Vaativat hiontaa
-
  * Johdatus
  * Asiakasprofiilit (Customer Profiles)
  * Sidosryhmäkartta (Stakeholder map)
@@ -26,11 +24,11 @@ Petcapsule OY
  * Tärkeimmät asiakaspolut 
  * Tärkeimmät piirteet/ominaisuudet
  * Käyttötapaukset
- * !! Yleiset vaatimukset !!
+ * Yleiset vaatimukset
  * Käyttöliittymä prototyyppi
  * Julkaisusuunnitelma ja priorisointi
  * Priorisointi
- * !! Standardit ja lähteet !!
+ * Standardit ja lähteet
 
 
 ## Johdatus
