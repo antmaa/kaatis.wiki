@@ -5,7 +5,7 @@
 Yleiskuvaus	Käyttäjä kykenee sujuvasti kirjautumaan palveluun
 ## Kuva
 
-
+![](https://www.lucidchart.com/publicSegments/view/1387e6ec-d6ed-4411-b154-b3860b396b43/image.png)
 
 
 
