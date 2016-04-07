@@ -15,7 +15,7 @@ Alkuperäinen lähde: wikipedia.org
   * Päiväys / Versio	23.03.2016 / 1.2
   * Prosessi	Osa videopuheluominaisuutta
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * rooli 1	Käyttäjä	Lukuoikeudet
   * rooli 2	Ylläpitäjä	Luku- ja kirjoitusoikeudet
