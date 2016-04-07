@@ -37,7 +37,6 @@ Yleiskuvaus	Käyttäjä kykenee sujuvasti kirjautumaan palveluun
 ### Poikkeukset
  
    * 1 Järjestelmässä on jo luotu tunnus kyseisellä käyttäjätunnuksella jolloin järjestelmä pyytää uutta ehdotusta.
-
    * 2 Järjestelmä ei löydä vastaavuutta käyttäjän syöttämälle laitekoodille
 
 
