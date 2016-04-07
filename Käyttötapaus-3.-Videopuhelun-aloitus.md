@@ -12,7 +12,7 @@ Alkuperäinen lähde: wikipedia.org
 
 ###Laatija	Tero Björkman
 
-  * Päiväys / Versio	23.10.2016 / 1.2
+  * Päiväys / Versio	23.03.2016 / 1.2
   * Prosessi	Osa videopuheluominaisuutta
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
