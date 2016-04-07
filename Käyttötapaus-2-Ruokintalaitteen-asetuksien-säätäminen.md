@@ -3,6 +3,9 @@
   * Päiväys: 31.01.2016 / Versio: 1.2
   * Prosessi: Ruokintalaitteen asetuksien säätäminen
 	
+## Kuva
+![](https://www.lucidchart.com/publicSegments/view/4d9f50a1-3827-4c1f-8958-025c82aecf5d/image.png)
+
 ### Käyttäjäroolit	
 
   * rooli 1	Käyttäjä   
