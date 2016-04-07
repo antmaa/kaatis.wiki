@@ -26,9 +26,8 @@ Petcapsule OY
  * Käyttötapaukset
  * Yleiset vaatimukset
  * Käyttöliittymä prototyyppi
- * Julkaisusuunnitelma ja priorisointi
  * Priorisointi
- * Standardit ja lähteet
+ * Lähteet
 
 
 ## Johdatus
@@ -243,38 +242,6 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
-
-
-
-
-
-
-
-##  Julkaisusuunnitelma ja priorisointi
-
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
-
-
-Toiminnallisuudet ja toteuttamisjärjestys
-
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
-  *     
-
-
-
-
-
-## Standardit ja lähteet
-
-
-
-
-
-# Lähteet
 
 # Lähteitä
 
