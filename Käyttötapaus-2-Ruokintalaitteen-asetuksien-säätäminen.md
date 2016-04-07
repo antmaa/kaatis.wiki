@@ -41,8 +41,6 @@ v1	Pilvipalvelun käyttäminen ei saa kestää kauemmin kuin 3 sekuntia
 
 Asiakas vaihtaa asetuksia keskimäärin 3 kertaa viikossa.
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
 # Lähde
 
 Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
