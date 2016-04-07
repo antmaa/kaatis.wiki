@@ -19,7 +19,7 @@ Testissä painetaan videopuhelu-toiminnossa olevia vasen- ja oikea-painikkeita j
 ### Linkit
 
   * Vaatimus: Kamera kääntyy käyttäjän haluamaan suuntaan.   
-  * Käyttötapaus: [UC12345]()
+  * Käyttötapaus: [Linkki](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-4.-Kameran-k%C3%A4%C3%A4nt%C3%A4minen)
   * Ominaisuus: [Kameran kääntäminen](https://github.com/antmaa/kaatis/wiki/Ominaisuus:-Kameran-k%C3%A4%C3%A4nt%C3%A4minen)
 
 ### Alkutilanne (Pre-state): 
