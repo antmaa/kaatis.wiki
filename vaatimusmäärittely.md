@@ -228,6 +228,7 @@ Palvelu voidaan karkeasti jakaa lemmikin valvontaan, ruokintaan ja videopuheluih
 |VAL0207| Aplikaatio miellyttää kaikkien käyttäjien silmiä | Tietoturva |  Maaheimo | P3 |
 |VAL0208| Pet Capsule on saatavilla eri väreissä | Ulkonäkö |  Björkman | P3 |
 |VAL0209| Pet Capsulessa ei saa olla teräviä kulmia | Ulkonäkö |  Björkman | P2 |
+|VAL0210| Sovelluksessa tulee olla värit jotka värisokeat erottaa | Tietoturva |  Oinonen | P2 |
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
