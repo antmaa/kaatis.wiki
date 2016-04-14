@@ -14,7 +14,7 @@ Tällä ominaisuudella pystyy zoomaamaan kameraa videopuhelun aikana. Hyödyllin
 
 ### Alustavat käyttäjätarinat (User Storys)
 
- *_Käyttäjänä haluan nähdä lemmikkini, vaikka se olisi kaukana Pet Capsulen kamerasta_
+ * _Käyttäjänä haluan nähdä lemmikkini, vaikka se olisi kaukana Pet Capsulen kamerasta_
 
 ### Käyttöliittymänäkymä/mock
 
