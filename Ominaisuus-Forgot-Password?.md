@@ -14,7 +14,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Apua! Unohdin salasanani, enkä voi ruokkia Mustiani! Kunpa voisin jotenkin saada salasanani tietoon, ettei Musti näänny nälkään._
+* _Käyttäjänä haluan että voin kirjautua takaisin omalle käyttäjätililleni, vaikka unohdan salasanani_
 
 ### Käyttöliittymänäkymä/mock
 
