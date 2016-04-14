@@ -7,15 +7,9 @@
 
 Ruan automatisoitu annostelija, vaikka petcapsule sisältääkin manuaalisen ruokinta ominaisuuden videopuhelun yhteydessä on mahdollista myös valmiiksi asettaa ruoka ajat lemmikillesi.
 
-
-
-
-
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Kaikilla käyttäjillä ei ole aikaa valvoa jatkuvasti videopuhelun äärestä lemmikin ruokailua. Siksi tarvitaankin mielenrauhaa parantava automaattinen ruokinta ominaisuus._
-* _Pet alarm vastaa tähän ongelmaan, käyttäjä voi asettaa automaattiset ajat ja ruoka annosten koot jotka lemmikki tulee syömään._
-
+* _Käyttäjänä haluan, että laite ruokkii lemmikkiäni automaattisesti_
 
 ### Käyttöliittymänäkymä/mock
 
@@ -23,17 +17,16 @@ Ruan automatisoitu annostelija, vaikka petcapsule sisältääkin manuaalisen ruo
 
 [Linkki applikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
 
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Lemmikkisi olisi hyvä olla elossa.
-
-
+* Ruoan annostelijalla on oltava virtaa
+* Ruokinta asetukset on oltava tallennettuna
+* Pet Capsule -kopilla on oltava yhteys pilvipalveluun
+* Ruokintalaitteessa on oltava ruokaa säiliössä
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* petalarm lisälaitteessa on oltava virtaa. 
-* Laitteessa on myös oltava herkkuja.
+* Ruokintalaitteella voi olla lemmikin oma ruokakuppi alla
 
 
 
