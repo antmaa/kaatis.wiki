@@ -24,10 +24,6 @@ PetCapsuleen on mahdollista hankkia pallonheittokone. Sillä voi heittää pallo
 
 * Heittokone ei saa olla liian tehokas, jotta pallot eivät riko tavaroita asunnossa.
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
 ### Testaus
 
 [Linkki testitapaukseen](https://github.com/antmaa/kaatis/wiki/Testi-Pallon-heitto)
