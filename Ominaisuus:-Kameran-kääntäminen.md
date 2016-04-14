@@ -14,6 +14,7 @@ PetCapsulessa on videopuhelu toiminto. Tätä ominaisuutta voidaan käyttää ka
 
 ### Alustavat käyttäjätarinat (User Storys)
 
+ *_Käyttäjänä haluan käännellä Pet Capsule -koppini kameraa aplikaatiosta_
 
 ### Käyttöliittymänäkymä/mock
 
@@ -24,15 +25,8 @@ PetCapsulessa on videopuhelu toiminto. Tätä ominaisuutta voidaan käyttää ka
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Pet Capsule -kopilla on oltava virtaa
+* Kameran kääntömekanismi ei saa olla jumissa
 
 ### Testaus
 
