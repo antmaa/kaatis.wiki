@@ -5,12 +5,7 @@
 
 ### Kuvaus
 
-Asiakkaalla on mahdollisuus palauttaa salasanansa, jos se on pässyt unohtumaan.
-
-
-### Käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Asiakkaalla on mahdollisuus palauttaa salasanansa, jos se on pässyt unohtumaan..
 
 ### Alustavat käyttäjätarinat (User Storys)
 
@@ -21,7 +16,6 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/Forgot.PNG)
 
 [Linkki aplikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
