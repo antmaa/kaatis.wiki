@@ -17,7 +17,7 @@ Käyttäjä kääntää videopuhelun aikana toimivaa kameraa.
 
 ### Käyttötapauksen kuvaus
 
-https://raw.githubusercontent.com/antmaa/kaatis/master/Capsule%20Kamera%20K%C3%A4%C3%A4nt%C3%B6.PNG
+ [][https://raw.githubusercontent.com/antmaa/kaatis/master/Capsule%20Kamera%20K%C3%A4%C3%A4nt%C3%B6.PNG)
 
   * 1	Käyttäjä kirjautuu PetCapsule-sovellukseen.
   * 2	Sovellus yhdistää käyttäjän PetCapsule-boksiin.
