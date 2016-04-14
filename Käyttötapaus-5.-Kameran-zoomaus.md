@@ -17,6 +17,8 @@ Käyttötapauksessa käyttäjä zoomaa kameran kuvaamaa kuvaa videopuhelun aikan
 
 ### Käyttötapauksen kuvaus
 
+ ![](https://github.com/antmaa/kaatis/raw/master/Capsule%20Kamera%20Zoomaus.PNG)
+
   * 1	Käyttäjä kirjautuu PetCapsule-sovellukseen.
   * 2	Sovellus yhdistää käyttäjän PetCapsule-boksiin.
   * 3	Käyttäjä laittaa videopuhelun päälle.
