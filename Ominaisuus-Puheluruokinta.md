@@ -28,8 +28,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä näkee jatkuvasti ruudulla videokuvaa petcapsulesta
+* Pet Capsule -kopin ruokasäiliössä on oltava ruokaa
 * Aplikaatiosta voi annostella lemmikille ruokaa
 
+### Ominaisuuteen liittyvät ei-toiminnalliset vaatimukset
+
+* Ruokinta-asetukset voivat olla tallennettuna pilvipalveluun
 
 ### Testauksessa huomioitavaa:
 
