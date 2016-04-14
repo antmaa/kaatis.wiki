@@ -1,5 +1,3 @@
-![](https://www.lucidchart.com/publicSegments/view/b577fa02-af8d-4cc0-9bf9-2338b37db6a2/image.png)
-
 ## Laitteen yhdistäminen käyttäjään
 
 Yleiskuvaus	Käyttäjä kykenee sujuvasti kirjautumaan palveluun
@@ -23,7 +21,7 @@ Yleiskuvaus	Käyttäjä kykenee sujuvasti kirjautumaan palveluun
 
 ### Käyttötapauksen kuvaus
 
-![](https://www.lucidchart.com/publicSegments/view/1387e6ec-d6ed-4411-b154-b3860b396b43/image.png)
+![](https://www.lucidchart.com/publicSegments/view/b577fa02-af8d-4cc0-9bf9-2338b37db6a2/image.png)
 
   * 1	Käyttäjä syöttää uuden tunnuksen tiedot aplikaatiolle P1
   * 2	Järjestelmä tarkistaa että syötetyt tiedot vastaavat vaatimuksia ja hyväskyy tunnukset
