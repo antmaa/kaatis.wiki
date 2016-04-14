@@ -9,7 +9,7 @@ PetCapsuleen on mahdollista hankkia pallonheittokone. Sillä voi heittää pallo
 
 ### Alustavat käyttäjätarinat (User Storys)
 
- *_Käyttäjänä haluan heittää lemmikilleni palloa Pet Capsule -aplikaatiosta_
+ * _Käyttäjänä haluan heittää lemmikilleni palloa Pet Capsule -aplikaatiosta_
 
 ### Käyttöliittymänäkymä/mock
 
