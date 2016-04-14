@@ -14,6 +14,7 @@ Tällä ominaisuudella pystyy zoomaamaan kameraa videopuhelun aikana. Hyödyllin
 
 ### Alustavat käyttäjätarinat (User Storys)
 
+ *_Käyttäjänä haluan nähdä lemmikkini, vaikka se olisi kaukana Pet Capsulen kamerasta_
 
 ### Käyttöliittymänäkymä/mock
 
@@ -21,25 +22,7 @@ Tällä ominaisuudella pystyy zoomaamaan kameraa videopuhelun aikana. Hyödyllin
 
 [Linkki applikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
 
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Zoomaus tapahtuu painamalla ensin näyttöä jolloin siihen ilmestyy palkki. Palkin avulla käyttäjä saa suurennettua ja pienennettyä kameran kuvaamaa näkymää.
-
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
-
-### Testauksessa huomioitavaa:
-
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-* 
-
-
-### Aikataulu/Roadmap
+* Pet Capsule -kopilla on oltava virtaa
+* Zoomausmekanismi ei saa olla jumiutunut
