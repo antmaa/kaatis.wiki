@@ -10,7 +10,7 @@ Tällä ominaisuudella pystyy zoomaamaan kameraa videopuhelun aikana. Hyödyllin
 
 ### Käyttötapaukset (Use Cases)
 
-[Linkki käyttötapaukseen](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-5.-Kameran-zoomaus)
+[Linkki kameran zoomauksen käyttötapaukseen](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-5.-Kameran-zoomaus)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
