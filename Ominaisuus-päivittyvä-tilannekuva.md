@@ -7,22 +7,15 @@
 
 Kun käyttäjä avaa applikaation on ensimmäisessä ruudussa kirjautumisen jälkeen päivittyvä kuva huoneesta kameran kautta. Kuvan alla on kuvanotto aika. Kamera ottaa kuvan automaattisesti käyttäjän valitseman ajan välein.
 
-
-
-
-
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Jos käyttäjä haluaa nopeasti tarkistaa eläimensä hengissäolon tuo kuva tilanteesta turvaa_
-
-
+* _Käyttäjänä haluan, että voin aplikaatiosta nopeasti tarkistaa lemmikkini tilanteen_
 
 ### Käyttöliittymänäkymä/mock
 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/Image.PNG)
 
 [Linkki aplikaatioon](https://www.fluidui.com/editor/live/preview/p_OfEvoKIfyPltgXJAKgPwHfeTkU8ezw8f.1458211347833)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
