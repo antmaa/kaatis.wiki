@@ -7,23 +7,19 @@
 
 Videopuhelulla on ruokintatoiminto, jolla voi annostella lemmikille ruokaa ja seurata kun lemmikki syö.
 
-
 ### Käyttötapaukset (Use Cases)
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-2-Ruokintalaitteen-asetuksien-s%C3%A4%C3%A4t%C3%A4minen)
-
+* [Puheluruokinta Use Case](https://github.com/antmaa/kaatis/wiki/K%C3%A4ytt%C3%B6tapaus-2-Ruokintalaitteen-asetuksien-s%C3%A4%C3%A4t%C3%A4minen)
 
 ### Alustavat käyttäjätarinat (User Storys)
 
 * _Käyttäjänä haluan, että voin seurata kun lemmikkini syö kun olen poissa kotoa_
 
-
 ### Käyttöliittymänäkymä/mock
 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/Capsule.Feed.Call.PNG)
-
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
