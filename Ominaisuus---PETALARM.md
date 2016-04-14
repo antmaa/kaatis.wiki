@@ -8,9 +8,6 @@
 Petalarm on pieni pattereilla toimiva lisälaite, joka sylkee lemmikin herkkuja ja pitää pienen lemmikkiin ehdollistetun äänen. Petalarmia voi käyttää petcapsule aplikaation videopuhelu näytöstä.
 
 
-
-
-
 ### Alustava käyttäjätarina (User Story)
 
 * _Käyttäjänä haluan, että voin kutsua lemmikkini PetCapsulen luo videopuhelun aikana._
@@ -24,14 +21,14 @@ Petalarm on pieni pattereilla toimiva lisälaite, joka sylkee lemmikin herkkuja 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä voi videopuhelun yhteydessä painaa PETALARM
-* Herkun toivossa pörröinen ystäväsi saapuu videokuvaan
+* Pet Capsule aplikaatiolla on oltava yhteys Pet Capsule -koppiin
+* Käyttäjä voi videopuhelun yhteydessä painaa PETALARM-nappia.
+* petalarm lisälaitteessa on oltava virtaa. 
 
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* petalarm lisälaitteessa on oltava virtaa. 
-* Laitteessa on myös oltava herkkuja.
+* Laitteessa voi olla herkkuja.
 
 
 
