@@ -7,26 +7,22 @@
 
 PetCapsuleen on mahdollista hankkia pallonheittokone. Sillä voi heittää palloa omalle koiralleen. Kuvayhteys toteutuu videopuhelun kautta. Koneeseen voi ladata tietyn määrän palloja heitettäväksi ja siinä on kuppi johon koira voi pudottaa hakemiaan palloja.
 
-
-### Käyttötapaukset (Use Cases)
-
-
 ### Alustavat käyttäjätarinat (User Storys)
 
+ *_Käyttäjänä haluan heittää lemmikilleni palloa Pet Capsule -aplikaatiosta_
 
 ### Käyttöliittymänäkymä/mock
 
 ![](https://raw.githubusercontent.com/antmaa/kaatis/master/Pallonheittokone.PNG)
 
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* PetCapsule-boksissa pitää olla pallonheittokone. Heittokone ei saa olla liian tehokas, jotta pallot eivät riko tavaroita asunnossa.
+* PetCapsule-boksissa pitää olla pallonheittokone
+* Heittokoneessa on oltava palloja
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Heittokone ei saa olla liian tehokas, jotta pallot eivät riko tavaroita asunnossa.
 
 ### Ominaisuuteen liittyvät rajaukset
 
